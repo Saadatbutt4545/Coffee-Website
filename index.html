@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee-Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+</head>
+<body>
+    
+    <header class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fa-solid fa-mug-hot"></i> Coffee<span>House</span>
+            </div>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="icons">
+                <div class="toggle-theme" id="themeToggle">
+                    <i class="fa-solid fa-moon" id="theme-icon"></i>
+                </div>
+
+                <div class="hamburger" id="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section" id="home">
+        <div class="hero-glass">
+            <div class="hero-text">
+                <h1>Start Your Day <span>Right</span></h1>
+                <p>Experience the aroma of freshly brewed made just for you.</p>
+                <a href="#" class="hero-btn">Order Now</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero-img -coffee.png" alt="hero-img -coffee">
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="features-title">
+            <h2>Why <span>Choose Us</span></h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iure, quibusdam?</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <i class="fa-solid fa-mug-saucer"></i>
+                <h3>Premium Beans</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Explicabo, mollitia.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-mug-hot"></i>
+                <h3>Handcrafted</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Explicabo, mollitia.</p>
+            </div>
+
+            <div class="feature-card">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>Sustainable</h3>
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Explicabo, mollitia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-advanced" id="menu">
+        <div class="menu-adv-title">
+            <h2>Signature <span>Drinks</span></h2>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem molestiae beatae nesciunt!</p>
+        </div>
+
+        <div class="menu-adv-grid">
+            <div class="menu-adv-card">
+                <div class="menu-adv-img">
+                    <img src="images/Espresso.png" alt="Espresso">
+                </div>
+                <div class="menu-adv-info">
+                    <h3>Espresso</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <span>$120.01</span>
+                </div>
+            </div>
+
+            <div class="menu-adv-card">
+                <div class="menu-adv-img">
+                    <img src="images/Latte.png" alt="Latte">
+                </div>
+                <div class="menu-adv-info">
+                    <h3>Latte</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <span>$120.01</span>
+                </div>
+            </div>
+
+            <div class="menu-adv-card">
+                <div class="menu-adv-img">
+                    <img src="images/Mocha.png" alt="Mocha">
+                </div>
+                <div class="menu-adv-info">
+                    <h3>Mocha</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    <span>$120.01</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="testimonials-title">
+            <h2>What Our <span>Customers</span></h2>
+        </div>
+
+        <div class="testimonials-carousel">
+            <button class="carousel-btn prev" aria-level="Previous testimonial">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <div class="testimonials-wrapper">
+                <div class="testimonial-card active">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam tempore et sed.</p>
+                    <div class="testimonial-author">
+                        <img src="images/Sarah K.jpg" alt="Customer-1">
+                        <div>
+                            <h4>Sarah K.</h4>
+                            <small>Regular Customer</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card ">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam tempore et sed.</p>
+                    <div class="testimonial-author">
+                        <img src="images/David.jpg" alt="Customer-2">
+                        <div>
+                            <h4>David M.</h4>
+                            <small>Coffee Enthusiast</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card active">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquam tempore et sed.</p>
+                    <div class="testimonial-author">
+                        <img src="images/Emily.jpg" alt="Customer-3">
+                        <div>
+                            <h4>Emily R.</h4>
+                            <small>Desiner</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-btn next" aria-label="Next testimonial">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+    </section>
+
+
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>About <span>Our Coffee</span></h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut, sint! Laborum nemo similique aliquid veniam?
+                    Lorem ipsum dolor sit amet.
+                    Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repudiandae, quas?
+                </p>
+                <p>
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Pariatur itaque vel dolores!
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Id, voluptatem!
+                    Lorem ipsum dolor sit amet.
+                </p>
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            </div>
+
+            <div class="about-image">
+                <img src="images/Coffee beans and cup.jpg" alt="Coffee beans and cup">
+                <div class="decorative-shope"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="specialties-section">
+        <div class="container specialties-container">
+
+            <h2 class="section-title">Why <span>Choose Us</span></h2>
+
+            <div class="specialties-grid">
+
+                <div class="specialty-card" tabindex="0" aria-label="Freshli roasted beans">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3>Freshly Roasted Beans</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum voluptas vero ab!</p>
+                </div>
+
+                <div class="specialty-card" tabindex="0" aria-label="Skilled baristas">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <h3>Skilled Baristas</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum voluptas vero ab!</p>
+                </div>
+
+                <div class="specialty-card" tabindex="0" aria-label="Cozy atmosphere">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-mug-saucer"></i>
+                    </div>
+                    <h3>Cozy atmosphere</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum voluptas vero ab!</p>
+                </div>
+
+                <div class="specialty-card" tabindex="0" aria-label="Sustainable sourcing">
+                    <div class="icon-wrapper">
+                        <i class="fa-solid fa-leaf"></i>
+                    </div>
+                    <h3>Sustainable sourcing</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum voluptas vero ab!</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="container contact-container">
+            <h2 class="section-title">Get in <span>Touch</span></h2>
+
+            <form class="contact-form" novalidate>
+
+                <div class="input-group">
+                    <input type="text" name="name" id="name" required>
+                    <label for="name">Full Name</label>
+                    <i class="fa-solid fa-circle-user input-icon"></i>
+                    <span class="error-message">please enter your name.</span>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" name="email" id="email" required>
+                    <label for="email">Email Address</label>
+                    <i class="fa-solid fa-envelope input-icon"></i>
+                    <span class="error-message">please enter your valid email.</span>
+                </div>
+
+                <div class="input-group">
+                    <textarea  id="message" name="message" rows="5" required></textarea>
+                    <label for="message">Your Message</label>
+                    <i class="fa-solid fa-comment input-icon"></i>
+                    <span class="error-message">please write a message.</span>
+                </div>
+
+                <button class="btn btn-primary submit-btn" type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
